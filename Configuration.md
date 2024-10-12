@@ -24,6 +24,7 @@ interface Config {
   backfill: boolean // Whether or not you'd like to donate spare storage (up to `max_cache`)
   compare_nodes: boolean // Whether or not to compare nodes with others (DO NOT TURN OFF)
   compare_files: boolean // Whether or not to compare nodes with others
+  database_logs: boolean // Whether or not to log successful queries
   cache_s3: boolean // Whether or not S3 files should be cached
   s3_access_key_id: string
   s3_secret_access_key: string
