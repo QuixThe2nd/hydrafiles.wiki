@@ -30,3 +30,6 @@ interface Config {
   s3_endpoint: string
 }
 ```
+
+### S3
+If you have configured your client to connect to an S3-compatible bucket, to maintain anonymity, ensure your bucket is not publicly accessible, and only your node can access it.
