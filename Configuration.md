@@ -1,5 +1,7 @@
 Default values can be found at `/config.default.json`.
+
 If running via startup file, custom config can be set at `/config.json`.
+
 ```ts
 interface Config {
   port: number // HTTP listen port
