@@ -14,7 +14,6 @@ interface Config {
   bootstrap_nodes: string[] // Root URL (`https://hostname:port`) of nodes to bootstrap network connection off
   public_hostname: string // Root URL (`https://hostname:port`) to announce to other nodes
   prefer_node: 'HIGHEST_HITRATE' | 'FASTEST' | 'LEAST_USED' | 'RANDOM' // Order to check nodes when fetching data from the network
-  max_concurrent_nodes: number // Max number of concurrent connections to nodes created by a single task
   upload_secret: string // Place random string to authenticate HTTP uploads
   memory_threshold: number // When expected RAM usage + `memory_threshold` is greater than free memory, pause tasks
   memory_threshold_reached_wait: number // How frequently to recheck memory usage if tasks are paused in MS
