@@ -2,6 +2,10 @@ Default values can be found at `/config.default.json`.
 
 If running via startup file, custom config can be set at `/config.json`.
 
+If running via compiled binary, config can be piped like this: `./hydrafiles ./config.json`.
+
+If using as library, config can be piped like this: `new Hydrafiles(config)`.
+
 ### Options
 ```ts
 interface Config {
