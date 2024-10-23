@@ -1,5 +1,6 @@
 Default values can be found at `/config.default.json`.
 
+### Usage
 If running via startup file, custom config can be set at `/config.json`.
 
 If running via compiled binary, config can be piped like this: `./hydrafiles ./config.json`.
