@@ -15,7 +15,6 @@ interface Config {
   max_cache: number // Max cache size in bytes, will purge cache when reached (0 = No Cache, -1 = Unlimited)
   perma_files: string[] // Files to keep during cache purge
   burn_rate: number // If `max_cache` isn't -1: Percentage of cache to clear when `max_cache` reached (0 = 0% deleted, 0.5 = 50% deleted, 1 = 100% deleted) (Files will still be deleted even with this option set to 0, this config deletes additional space to make cache purges less frequent)
-  metadata_endpoint: string // Endpoint to fetch file metadata from
   bootstrap_nodes: string[] // Root URL (`https://hostname:port`) of nodes to bootstrap network connection off
   public_hostname: string // Root URL (`https://hostname:port`) to announce to other nodes
   prefer_node: 'HIGHEST_HITRATE' | 'FASTEST' | 'LEAST_USED' | 'RANDOM' // Order to check nodes when fetching data from the network
