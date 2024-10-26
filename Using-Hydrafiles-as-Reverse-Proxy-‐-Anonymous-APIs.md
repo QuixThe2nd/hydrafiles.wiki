@@ -2,7 +2,7 @@ Hydrafiles v0.4.0 introduced reverse proxies. This allows clients to host HTTP A
 
 ## How does it work?
 This uses the same routing mechanism that Hydrafiles uses for serving static files. The core differences are:
-- Instead of requesting via file hash, peer requests via endpoint's public key.## 
+- Instead of requesting via file hash, peer requests via endpoint's public key.
 - Response checksum isn't validated, instead signature is validated.
 
 ## Instructions
