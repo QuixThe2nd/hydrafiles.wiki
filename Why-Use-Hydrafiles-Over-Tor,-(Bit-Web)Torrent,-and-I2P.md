@@ -8,4 +8,4 @@ Let's start with a privacy comparison. With Tor & I2P, if you control x% of the 
 
 Next is availability/accessibility. Same as BitTorrent, with Tor & I2P, your users need special software to access the network and retrieve content. With Hydrafiles, clients can leech from the network using normal HTTP requests, optionally running a full node to validate or contribute to the network.
 
-Finally is user privacy. Hydrafiles does not provide any user privacy. Hydrafiles is intended for anonymous distribution of content. It is your users (and your) responsibility to protect their identity if needed.
+Finally, there is user privacy. Hydrafiles does not provide any user privacy. Hydrafiles is intended for anonymous distribution of content. It is your users (and your) responsibility to protect their identity if needed.
