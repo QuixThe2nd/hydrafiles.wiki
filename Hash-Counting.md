@@ -1,7 +1,7 @@
 The goal of hash counting is to allow peers to anonymously cast votes without hard consensus. It is designed with the intention to withstand malicious actors in a gossip-like environment. Hash counting is used in Hydrafiles to allow peers to rank the relevance/importance of files.
 
 ## How does it work?
-Peers in the Hydrafiles network exchange lists of files. To boost the rank of a file, the peer can cast a vote for the file.
+Peers in the Hydrafiles network exchange lists of files. To boost the rank of a file, the peer can cast a vote for the file. The peer can choose when to cast a vote. For example on download.
 
 You can imagine a vote working like this:
 ```
