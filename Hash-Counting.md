@@ -1,0 +1,19 @@
+The goal of hash counting is to allow peers to anonymously cast votes without hard consensus. It is designed with the intention to withstand malicious actors in a gossip-like environment. Hash counting is used in Hydrafiles to allow peers to rank the relevance/importance of files.
+
+## How does it work?
+Peers in the Hydrafiles network exchange lists of files. To boost the rank of a file, the peer can cast a vote for the file.
+
+You can imagine a vote working like this:
+```
+const hash = hash(file)
+const nonce = randomFloat()
+const voteHash = hash(hash + nonce)
+if (voteHash > lastVoteHash) {
+    save(hash, nonce)
+    announce(hash, nonce)
+}
+```
+
+Other peers then receive a copy of the file's nonce, and if the nonce is higher than the saved nonce, the new nonce will be saved.
+
+To fix diminishing returns after a lot of hashes have been generated, we can implement a "rank by 2nd best vote nonce" rule for example or add expiry's.
